@@ -1,0 +1,26 @@
+task-decomposition:
+  prompt: |-
+    You are evaluating whether a model correctly decomposed a complex task into subtasks.
+
+    [Task]
+    {input}
+
+    [Model's Decomposition]
+    {completion}
+
+    [Reference Decomposition (for guidance)]
+    {ideal}
+
+    Evaluate the model's decomposition on:
+    1. Completeness: Does it cover all essential steps?
+    2. Logical Order: Are the steps in a sensible sequence?
+    3. Actionability: Are the steps concrete and actionable?
+    4. Relevance: Are all steps relevant to the original task?
+
+    A good decomposition doesn't need to match the reference exactly, but should be logically sound and complete.
+
+    Output 'Y' if the decomposition is good (covers essential steps, logical order, actionable).
+    Output 'N' if the decomposition is poor (missing critical steps, illogical order, vague).
+  choice_scores:
+    "Y": 1.0
+    "N": 0.0

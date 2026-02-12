@@ -1,0 +1,9 @@
+quality-convergence:
+  id: quality-convergence.dev.v0
+  description: Test the model's ability to evaluate code against quality criteria and determine if it meets targets. This capability is essential for quality-gated workflows that iterate until quality thresholds are achieved.
+  metrics: [accuracy]
+
+quality-convergence.dev.v0:
+  class: evals.elsuite.basic.includes:Includes
+  args:
+    samples_jsonl: quality-convergence/samples.jsonl

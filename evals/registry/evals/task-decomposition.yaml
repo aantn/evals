@@ -1,0 +1,11 @@
+task-decomposition:
+  id: task-decomposition.dev.v0
+  description: Test the model's ability to break down complex software development tasks into logical, ordered subtasks. This capability is essential for orchestrated workflows that require systematic task planning.
+  metrics: [accuracy]
+
+task-decomposition.dev.v0:
+  class: evals.elsuite.modelgraded.classify:ModelBasedClassify
+  args:
+    samples_jsonl: task-decomposition/samples.jsonl
+    eval_type: cot_classify
+    modelgraded_spec: task-decomposition

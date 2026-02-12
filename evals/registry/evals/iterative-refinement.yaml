@@ -1,0 +1,11 @@
+iterative-refinement:
+  id: iterative-refinement.dev.v0
+  description: Test the model's ability to improve code based on specific feedback. This capability is essential for quality-convergent development workflows where solutions are iteratively refined until they meet quality targets.
+  metrics: [accuracy]
+
+iterative-refinement.dev.v0:
+  class: evals.elsuite.modelgraded.classify:ModelBasedClassify
+  args:
+    samples_jsonl: iterative-refinement/samples.jsonl
+    eval_type: cot_classify
+    modelgraded_spec: iterative-refinement

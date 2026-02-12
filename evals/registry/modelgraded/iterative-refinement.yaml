@@ -1,0 +1,26 @@
+iterative-refinement:
+  prompt: |-
+    You are evaluating whether a model correctly fixed code based on feedback.
+
+    [Original Code and Feedback]
+    {input}
+
+    [Model's Fixed Code]
+    {completion}
+
+    [Reference Solution]
+    {ideal}
+
+    Evaluate whether the model's fix:
+    1. Addresses the specific issue mentioned in the feedback
+    2. Preserves the original functionality (doesn't break what was working)
+    3. Is syntactically correct
+    4. Follows good coding practices
+
+    The fix doesn't need to match the reference exactly, but must address the feedback correctly.
+
+    Output 'Y' if the fix correctly addresses the feedback.
+    Output 'N' if the fix is incorrect, incomplete, or introduces new issues.
+  choice_scores:
+    "Y": 1.0
+    "N": 0.0

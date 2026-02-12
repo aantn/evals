@@ -1,0 +1,26 @@
+# Babysitter Regression Test Suite
+#
+# This eval set tests capabilities that are important for orchestrated,
+# quality-gated development workflows (as implemented by tools like babysitter).
+#
+# These evals test:
+# - Task decomposition: Breaking complex tasks into subtasks
+# - Iterative refinement: Improving code based on feedback
+# - Quality convergence: Evaluating code against quality criteria
+# - Workflow planning: Planning and managing multi-step workflows
+#
+# Run with: oaievalset <model> babysitter-regression
+
+babysitter-regression:
+  evals:
+    # New evals for babysitter-style orchestration capabilities
+    - task-decomposition.dev.v0
+    - iterative-refinement.dev.v0
+    - quality-convergence.dev.v0
+    - workflow-planning.dev.v0
+    # Existing multi-step reasoning evals
+    - multistep-word-problems.dev.v0
+    - multi-step-equations.dev.v0
+    # Code-related evals
+    - code_progress.dev.v0
+    - code_combination.dev.v0

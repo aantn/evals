@@ -1,0 +1,9 @@
+workflow-planning:
+  id: workflow-planning.dev.v0
+  description: Test the model's ability to plan development workflows, identify dependencies, determine iteration needs, and handle workflow failures. This capability is essential for orchestrated multi-step development processes.
+  metrics: [accuracy]
+
+workflow-planning.dev.v0:
+  class: evals.elsuite.basic.includes:Includes
+  args:
+    samples_jsonl: workflow-planning/samples.jsonl
